@@ -1,6 +1,8 @@
 ## Matthieu Hautsch — Energy Systems
 
-MS Civil & Environmental Engineering (Atmosphere/Energy) at Stanford University, Engineering Degree at Ecole Polytechnique
+MS Civil & Environmental Engineering (Atmosphere/Energy) at Stanford University, 
+Research Assistant in S. Glenzer's group at SLAC, working on inertial fusion
+Engineering Degree at Ecole Polytechnique
 
 ## Selected projects
 

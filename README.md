@@ -29,4 +29,4 @@ Min-cost flow on a time-expanded network for a 20,500-seat stadium, calibrated w
 ML pipeline benchmarking regressors and graph neural networks, with neighborhood-level validation to prevent spatial data leakage.
 
 ### ⚡ [Where DC Fast Chargers Are Viable](https://github.com/annasylla/mse226_project_ev_sitting) — Stanford MS&E 226
-Dataset of 7,285 California census tracts from public sources; XGBoost classifier.
+Learning on 7,285 California census tracts to spot where a fast charger is viable but missing.

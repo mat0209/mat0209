@@ -5,7 +5,7 @@
 - Engineering Degree at Ecole Polytechnique
 
 ## Interests
-Fusion energy · grid modeling and planning · optimization
+Fusion energy · grid modeling and planning · optimization and machine learning
 
 ## Selected projects
 

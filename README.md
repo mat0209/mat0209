@@ -20,7 +20,6 @@ Capacity expansion models (PyPSA-USA) testing what wave power adds to a decarbon
 
 ### 🏎️ [EV Optimal Racing Line & Race Strategy](https://github.com/Rwin2/EV-optimal-line-racing) — Stanford AA 222
 Optimization framework in Python for an electric race car: sequential convex programming with a hand-coded Simplex LP solver, time–energy Pareto front, battery sizing and race strategy.
-- My part: energy model, Pareto analysis, battery sizing, closed-form race strategy (KKT) validated numerically
 - Pace management cuts the required battery from **37 to 25 kWh (−32%)**
 
 ### 🏟️ [Stadium Evacuation as a Network Flow](https://github.com/lucasmbll/stadium_evacuation_optim_with_flow) — Ecole Polytechnique PSC MAP
@@ -31,4 +30,4 @@ Min-cost flow on a time-expanded network for a 20,500-seat stadium, calibrated w
 ML pipeline benchmarking regressors and graph neural networks, with neighborhood-level validation to prevent spatial data leakage.
 
 ### ⚡ [Where DC Fast Chargers Are Viable](https://github.com/annasylla/mse226_project_ev_sitting) — Stanford MS&E 226
-Dataset of 7,285 California census tracts from public sources; XGBoost classifier (holdout ROC AUC 0.76).
+Dataset of 7,285 California census tracts from public sources; XGBoost classifier.

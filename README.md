@@ -11,7 +11,6 @@ Fusion energy · grid modeling and planning · optimization
 
 ### ⚡ [France 2030 Power System Optimization](https://github.com/mat0209/ENERGY291-optimal-grid-France) — Stanford ENERGY 291
 MILP capacity expansion model (Julia/JuMP, HiGHS) co-optimizing investment and hourly dispatch of wind, solar, storage and transmission across 12 French regions, to replace ~10 GW of retiring nuclear.
-- 10 representative days (k-medoids) with inter-day storage state-of-charge linking
 - Cost-optimal mix: **12.6 GW wind + 32 GWh storage (~€3B/yr), no new transmission**
 
 ### 🌊 [Wave Energy in the California & O'ahu Grids](https://github.com/mat0209/Wave-energy-to-grid-CA) — Stanford CEE 276D

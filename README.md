@@ -5,7 +5,7 @@
 - Engineering Degree at Ecole Polytechnique
 
 ## Interests
-Fusion energy · grid modelling and planning · optimization
+Fusion energy · grid modeling and planning · optimization
 
 ## Selected projects
 
@@ -30,3 +30,6 @@ Min-cost flow on a time-expanded network for a 20,500-seat stadium, calibrated w
 
 ### 🏠 [Airbnb Price Prediction](https://github.com/Ethancohenn/cs229-airbnb-pricing-gnn) — Stanford CS 229
 ML pipeline benchmarking regressors and graph neural networks, with neighborhood-level validation to prevent spatial data leakage.
+
+### ⚡ [Where DC Fast Chargers Are Viable](https://github.com/annasylla/mse226_project_ev_sitting) — Stanford MS&E 226
+Dataset of 7,285 California census tracts from public sources; XGBoost classifier (holdout ROC AUC 0.76).
